@@ -58,6 +58,8 @@ define('PROJ_RAMANUJAN',        52);
 define('PROJ_LODA',             53);
 define('PROJ_CENTRAL',          54);
 define('PROJ_YAFU',             55);
+define('PROJ_GAIA',             56);
+define('PROJ_KESSLER',          57);
 define('PROJ_SCIENCE_UNITED',  101);
 
 ?>

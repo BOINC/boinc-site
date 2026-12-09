@@ -275,6 +275,30 @@ $astro_phys_chem = array(
 //            array(KW_ASTRONOMY, KW_OCEANIA, KW_AUSTRALIA)
 //        ),
         project(
+            PROJ_KESSLER,
+            'Kessler@home',
+            'https://kesslerathome.org/',
+            'NASA Goddard Space Flight Center',
+            tra('Astrophysics'),
+            tra('Simulate the debris environment in Low Earth Orbit (LEO)'),
+            '',
+            '',
+            tra('Help prevent a cascade of collisions in low Earth orbit'),
+            array(KW_ASTRONOMY, KW_US)
+        ),
+        project(
+            PROJ_GAIA,
+            'Gaia@home',
+            'https://gaiaathome.eu/gaiaathome/',
+            'Adam Mickiewicz University in Poznań',
+            tra('Astrophysics'),
+            tra('Reconstruct the shapes of asteroids from their lightcurves.'),
+            '',
+            '',
+            tra('Study the properties of asteroids'),
+            array(KW_ASTRONOMY, KW_EUROPE, KW_POLAND)
+        ),
+        project(
             PROJ_ASTEROIDS,
             "Asteroids@home",
             "https://asteroidsathome.net/boinc/",
@@ -477,18 +501,18 @@ $math = array(
             tra("Study the Internet"),
             array(KW_MATH_CS)
         ),
-//        project(
-//            PROJ_AMICABLE,
-//            "Amicable Numbers",
-//            "https://sech.me/boinc/Amicable/",
-//            tra("Independent"),
-//            tra("Mathematics"),
-//            tra("'Amicable numbers' are pairs where the sum of the proper divisors of each is equal to the other number. The goal of this project is to collect all amicable numbers up to a very large limit."),
-//            "",
-//            "",
-//            tra("Do research in number theory"),
-//            array(KW_MATH_CS, KW_NUMBER_THEORY, KW_EUROPE)
-//        ),
+        project(
+            PROJ_AMICABLE,
+            "Amicable Numbers",
+            "https://sech.me/boinc/Amicable/",
+            tra("Independent"),
+            tra("Mathematics"),
+            tra("'Amicable numbers' are pairs where the sum of the proper divisors of each is equal to the other number. The goal of this project is to collect all amicable numbers up to a very large limit."),
+            "",
+            "",
+            tra("Do research in number theory"),
+            array(KW_MATH_CS, KW_NUMBER_THEORY, KW_EUROPE)
+        ),
         project(
             PROJ_NUMBERFIELDS,
             "NumberFields@home",
