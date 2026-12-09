@@ -17,34 +17,8 @@ J2  - Nucl. Acids Res.
 LA  - en
 SN  - 0305-1048, 1362-4962
 UR  - https://academic.oup.com/nar/article-lookup/doi/10.1093/nar/gkt970
-Y2  - 2022/11/23/20:19:09
 L1  - https://academic.oup.com/nar/article-pdf/42/D1/D279/3691406/gkt970.pdf
-ER  - 
-
-TY  - CONF
-TI  - Distributed computing and modeling & simulation: Speeding up simulations and creating large models
-AU  - Taylor, Simon J. E.
-AU  - Ghorbani, Mohammadmersad
-AU  - Mustafee, Navonil
-AU  - Turner, Stephen J.
-AU  - Kiss, Tamas
-AU  - Farkas, Daniel
-AU  - Kite, Shane
-AU  - Strassburger, Steffen
-T2  - 2011 Winter Simulation Conference - (WSC 2011)
-C1  - Phoenix, AZ, USA
-C3  - Proceedings of the 2011 Winter Simulation Conference (WSC)
-DA  - 2011/12//
-PY  - 2011
-DO  - 10.1109/WSC.2011.6147748
-DP  - DOI.org (Crossref)
-SP  - 161
-EP  - 175
-PB  - IEEE
-SN  - 978-1-4577-2109-0 978-1-4577-2108-3 978-1-4577-2106-9 978-1-4577-2107-6
-ST  - Distributed computing and modeling & simulation
-UR  - http://ieeexplore.ieee.org/document/6147748/
-Y2  - 2022/11/23/20:19:10
+N1  - <p>Full text states that SIMAP uses volunteer-contributed CPU time through the BOINCSIMAP public-resource-computing network and that SIMAP can only be maintained with BOINC. It acknowledges the BOINCSIMAP community. Full text verified via publisher and University of Birmingham repository.</p>
 ER  - 
 
 TY  - JOUR
@@ -64,8 +38,9 @@ LA  - en
 SN  - 0305-1048, 1362-4962
 ST  - SIMAP
 UR  - https://academic.oup.com/nar/article-lookup/doi/10.1093/nar/gkj106
-Y2  - 2022/11/23/20:19:09
+L1  - https://pmc.ncbi.nlm.nih.gov/articles/PMC1347468/pdf/
 L1  - https://academic.oup.com/nar/article-pdf/34/suppl_1/D252/3925413/gkj106.pdf
+N1  - <p>Full text says the calculation client includes the BOINC core client for BOINC-based grid systems. Full text verified in PubMed Central.</p>
 ER  - 
 
 TY  - JOUR
@@ -90,8 +65,8 @@ EP  - D226
 LA  - en
 SN  - 0305-1048, 1362-4962
 UR  - https://academic.oup.com/nar/article-lookup/doi/10.1093/nar/gkp949
-Y2  - 2022/11/23/20:19:09
 L1  - https://academic.oup.com/nar/article-pdf/38/suppl_1/D223/11218232/gkp949.pdf
+N1  - <p>Full text identifies BOINCSIMAP as the public-resource-computing project performing most calculations and acknowledges the BOINCSIMAP community. It cites the SIMAP resource-computing paper (Rattei et al., 2007). Full text verified in PubMed Central.</p>
 ER  - 
 
 TY  - JOUR
@@ -118,7 +93,29 @@ J2  - Nucleic Acids Research
 LA  - en
 SN  - 0305-1048, 1362-4962
 UR  - https://academic.oup.com/nar/article-lookup/doi/10.1093/nar/gkm963
-Y2  - 2022/11/23/20:19:09
+L1  - https://pmc.ncbi.nlm.nih.gov/articles/PMC2238827/pdf/
 L1  - https://academic.oup.com/nar/article-pdf/36/suppl_1/D289/7635728/gkm963.pdf
+N1  - <p>Full text states most calculations are performed by the BOINCSIMAP public-resource-computing project, acknowledges its community, and cites the paper on public-resource computing and systematic precalculation (Rattei et al., 2007). Full text verified in PubMed Central.</p>
+ER  - 
+
+TY  - JOUR
+TI  - SIMAP—the similarity matrix of proteins
+AU  - Arnold, Roland
+AU  - Rattei, Thomas
+AU  - Tischler, Patrick
+AU  - Truong, Minh-Duc
+AU  - Stümpflen, Volker
+AU  - Mewes, Werner
+T2  - Bioinformatics
+DA  - 2005/09/01/
+PY  - 2005
+DO  - 10.1093/bioinformatics/bti1107
+VL  - 21
+IS  - Suppl 2
+SP  - ii42
+EP  - ii46
+UR  - https://doi.org/10.1093/bioinformatics/bti1107
+N1  - <div data-schema-version="9"><p>Listed in the BOINC project's scientific-publications bibliography. The article presents the SIMAP database and its computation infrastructure; the 2006 SIMAP paper cites it. Verify exact full-text language before publication if required.</p>
+</div>
 ER  - 
 
