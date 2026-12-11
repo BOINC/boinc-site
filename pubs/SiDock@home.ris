@@ -1,7 +1,8 @@
 TY  - CONF
-TI  - Optimization of the Workflow in a BOINC-Based Desktop Grid for Virtual Drug Screening
+TI  - Optimization of the Workflow in a BOINC-Based Desktop Grid for Virtual Drug Screening
 AU  - Nikitina, Natalia
 AU  - Ivashko, Evgeny
+T2  - Supercomputing (RuSCDays 2022)
 A2  - Voevodin, Vladimir
 A2  - Sobolev, Sergey
 A2  - Yakobovskiy, Mikhail
@@ -9,17 +10,16 @@ A2  - Shagaliev, Rashit
 T3  - Lecture Notes in Computer Science
 AB  - This paper presents an analysis of a BOINC-based volunteer computing project SiDock@home. The project implements virtual drug screening. We analyse the employed workflow describing the processes of task generation, results creation, validation and assimilation. Basing on this analysis, we propose an optimized workflow aimed at minimization of computing intensity and scaling up the granularity of the results.
 C1  - Cham
-C3  - Supercomputing
 DA  - 2022///
 PY  - 2022
 DO  - 10.1007/978-3-031-22941-1_50
-DP  - Springer Link
 SP  - 686
 EP  - 698
 LA  - en
 PB  - Springer International Publishing
 SN  - 978-3-031-22941-1
 UR  - https://link.springer.com/chapter/10.1007/978-3-031-22941-1_50
+N1  - <p>The full chapter explicitly identifies SiDock@home as a BOINC-based volunteer-computing project and analyzes its operational workflow and measured project performance, including SiDock@home task and screening data.</p>
 KW  - Virtual screening
 KW  - Distributed computing
 KW  - BOINC
@@ -35,6 +35,7 @@ AU  - Jukić, Marko
 AU  - Kralj, Sebastjan
 AU  - Nikitina, Natalia
 AU  - Bren, Urban
+T2  - Computer Science Protecting Human Society Against Epidemics (ANTICOVID 2021)
 A2  - Byrski, Aleksander
 A2  - Czachórski, Tadeusz
 A2  - Gelenbe, Erol
@@ -43,17 +44,16 @@ A2  - Murayama, Yuko
 T3  - IFIP Advances in Information and Communication Technology
 AB  - COVID-19 is a disease caused by severe acute respiratory syndrome coronavirus 2 or SARS-CoV-2 pathogen. Although a number of new vaccines are available to combat this threat, a high prevalence of novel mutant viral variants is observed in all world regions affected by this infection. Among viral proteomes, the highly glycosylated spike protein (Sprot) of SARS-CoV-2 has received the most attention due to its interaction with the host receptor ACE2. To understand the mechanisms of viral variant infectivity and the interaction of the RBD of Sprot with the host ACE2, we performed a large-scale mutagenesis study of the RBD-ACE2 interface by performing 1780 point mutations in silico and identifying the ambiguous stabilisation of the interface by the most common point mutations described in the literature. Furthermore, we pinpointed the N501Y mutation at the RBD of Sprot as profoundly affecting complex formation and confirmed greater stability of the N501Y mutant compared to wild-type (WT) viral S protein by molecular dynamics experiments. These findings could be important for the study and design of upcoming vaccines, PPI inhibitor molecules, and therapeutic antibodies or antibody mimics.
 C1  - Cham
-C3  - Computer Science Protecting Human Society Against Epidemics
 DA  - 2021///
 PY  - 2021
 DO  - 10.1007/978-3-030-86582-5_1
-DP  - Springer Link
 SP  - 1
 EP  - 13
 LA  - en
 PB  - Springer International Publishing
 SN  - 978-3-030-86582-5
 UR  - https://link.springer.com/chapter/10.1007/978-3-030-86582-5_1
+N1  - <p>The full text thanks participants in the COVID.SI community and gives the sidock.si URL. SiDock@home also lists this chapter on its official publications page; the chapter's main text describes in-silico mutagenesis and molecular-dynamics analyses rather than explicitly identifying a BOINC computation.</p>
 KW  - Drug design
 KW  - COVID-19
 KW  - Point mutation
@@ -68,6 +68,7 @@ AU  - Nikitina, Natalia
 AU  - Manzyuk, Maxim
 AU  - Podlipnik, Črtomir
 AU  - Jukić, Marko
+T2  - Computer Science Protecting Human Society Against Epidemics (ANTICOVID 2021)
 A2  - Byrski, Aleksander
 A2  - Czachórski, Tadeusz
 A2  - Gelenbe, Erol
@@ -76,17 +77,16 @@ A2  - Murayama, Yuko
 T3  - IFIP Advances in Information and Communication Technology
 AB  - In this paper, we describe a volunteer computing project SiDock@home aimed at high-throughput virtual screening of a specially developed library of small compounds against a set of targets playing important roles in the life-cycle of the virus. The originality of the screening library and the molecular docking software allows us to obtain new knowledge about chemical space in relation to SARS-CoV-2. At the same time, the existing volunteer computing community provides us with a large computational power. Having risen to a size of a modern supercomputer in several months, SiDock@home becomes an independent general drug discovery project, with its first mission targeting SARS-CoV-2.
 C1  - Cham
-C3  - Computer Science Protecting Human Society Against Epidemics
 DA  - 2021///
 PY  - 2021
 DO  - 10.1007/978-3-030-86582-5_3
-DP  - Springer Link
 SP  - 23
 EP  - 34
 LA  - en
 PB  - Springer International Publishing
 SN  - 978-3-030-86582-5
 UR  - https://link.springer.com/chapter/10.1007/978-3-030-86582-5_3
+N1  - <p>The full chapter reports SiDock@home's BOINC setup, screening protocol, volunteer-computing performance, and results from its SARS-CoV-2-targeted virtual screening experiments.</p>
 KW  - Virtual screening
 KW  - Distributed computing
 KW  - BOINC
@@ -102,59 +102,58 @@ AU  - Nikitina, Natalia
 AU  - Manzyuk, Maxim
 AU  - Podlipnik, Črtomir
 AU  - Jukić, Marko
+T2  - Parallel Computing Technologies (PaCT 2021)
 A2  - Malyshkin, Victor
 T3  - Lecture Notes in Computer Science
 AB  - This paper addresses the performance evaluation of a heterogeneous distributed computing environment (Desktop Grid) for large-scale medicinal chemistry experiments in silico. Dynamic change of the set of computational nodes, their heterogeneity and unreliability impose difficulties on task scheduling and algorithm scaling. We analyze the performance, provide efficiency metrics, statistics and analysis of the volunteer computing project SiDock@home.
 C1  - Cham
-C3  - Parallel Computing Technologies
 DA  - 2021///
 PY  - 2021
 DO  - 10.1007/978-3-030-86359-3_26
-DP  - Springer Link
 SP  - 348
 EP  - 356
 LA  - en
 PB  - Springer International Publishing
 SN  - 978-3-030-86359-3
 UR  - https://link.springer.com/chapter/10.1007/978-3-030-86359-3_26
+N1  - <p>The full text explicitly identifies SiDock@home as a BOINC-based volunteer Desktop Grid and presents project-specific performance metrics and operational data.</p>
 KW  - Virtual screening
 KW  - Distributed computing
 KW  - BOINC
 KW  - Volunteer computing
-KW  - Desktop Grid
+KW  - Desktop grid
 KW  - Molecular docking
 KW  - Task scheduling
 ER  - 
 
 TY  - CONF
-TI  - Toward Crowdsourced Drug Discovery: Start-Up of the Volunteer Computing Project SiDock@home
+TI  - Toward Crowdsourced Drug Discovery: Start-Up of the Volunteer Computing Project SiDock@home
 AU  - Nikitina, Natalia
 AU  - Manzyuk, Maxim
 AU  - Jukić, Marko
 AU  - Podlipnik, Črtomir
 AU  - Kurochkin, Ilya
 AU  - Albertian, Alexander
+T2  - Supercomputing (RuSCDays 2021)
 A2  - Voevodin, Vladimir
 A2  - Sobolev, Sergey
 T3  - Communications in Computer and Information Science
 AB  - In this paper, we describe the experience of setting up a computational infrastructure based on BOINC middleware and running a volunteer computing project on its basis. We characterize the first series of computational experiments and review the project’s development in its first six months. The gathered experience shows that BOINC-based Desktop Grids allow to efficiently aid drug discovery at its early stages.
 C1  - Cham
-C3  - Supercomputing
 DA  - 2021///
 PY  - 2021
 DO  - 10.1007/978-3-030-92864-3_39
-DP  - Springer Link
 SP  - 513
 EP  - 524
 LA  - en
 PB  - Springer International Publishing
 SN  - 978-3-030-92864-3
-ST  - Toward Crowdsourced Drug Discovery
 UR  - https://link.springer.com/chapter/10.1007/978-3-030-92864-3_39
+N1  - <p>The full chapter describes launching and operating SiDock@home on BOINC and reports the project's first computational experiments, infrastructure, and volunteer-contributed capacity; it also cites project-specific screening work.</p>
 KW  - Distributed computing
 KW  - BOINC
 KW  - Volunteer computing
-KW  - Desktop Grid
+KW  - Desktop grid
 KW  - Molecular docking
 KW  - SARS-CoV-2
 KW  - Virtual drug screening
@@ -170,13 +169,137 @@ A2  - Malyshkin, Victor
 CY  - Cham
 DA  - 2017///
 PY  - 2017
-DP  - DOI.org (Crossref)
+DO  - 10.1007/978-3-319-62932-2_46
 VL  - 10421
 SP  - 480
 EP  - 491
 PB  - Springer International Publishing
 SN  - 978-3-319-62931-5 978-3-319-62932-2
-UR  - http://link.springer.com/10.1007/978-3-319-62932-2_46
-Y2  - 2024/05/19/13:28:16
+UR  - https://link.springer.com/chapter/10.1007/978-3-319-62932-2_46
+N1  - <p>The full chapter discusses BOINC and volunteer computing and presents a BOINC-based Desktop Grid scheduling implementation for virtual screening. Its experiments are simulations with GDB-9 molecules and 64 modeled nodes; the paper's implementation discussion identifies the Karelian Research Center Enterprise Desktop Grid rather than SiDock@home.</p>
+ER  - 
+
+TY  - CONF
+TI  - HiTViSc: High-Throughput Virtual Screening as a Service
+AU  - Nikitina, Natalia
+AU  - Ivashko, Evgeny
+T2  - Parallel Computing Technologies (PaCT 2023)
+T3  - Lecture Notes in Computer Science
+AB  - High-performance and high-throughput computing play an important role in drug development and, in particular, in solving the computationally intensive problem of virtual screening. The variety and complexity of tools require technical knowledge for selection, setup and usage of the computational platform. There is need for ready solutions and services to simplify the process. With low cost and high scalability, Desktop Grid systems can significantly expand the computational capacity available for a virtual screening. This paper describes High-Throughput Virtual Screening as a Service (HiTViSc): we present three logical levels of operation (computational, virtual screening and user level), the user workflows related to virtual screening, resource administration and visualization and analysis of results, and the multi-user access. The novelty of the work is related to implementation of the Desktop Grid as a Service concept.
+C1  - Cham
+DA  - 2023/08/21/
+PY  - 2023
+DO  - 10.1007/978-3-031-41673-6_7
+VL  - 14098
+SP  - 83
+EP  - 92
+LA  - en
+PB  - Springer Nature Switzerland
+SN  - 978-3-031-41672-9 978-3-031-41673-6
+UR  - https://link.springer.com/chapter/10.1007/978-3-031-41673-6_7
+N1  - <p>The full text says HiTViSc's design is based partly on experiments in the public BOINC project SiDock@home using CmDock and describes its work as developing research related to SiDock@home. The evidence is the stated project-specific experimental basis, not a claim that this chapter reports new antiviral hits.</p>
+KW  - Virtual screening
+KW  - BOINC
+KW  - Volunteer computing
+KW  - Desktop Grid
+KW  - High-throughput computing
+KW  - HiTViSc
+ER  - 
+
+TY  - CONF
+TI  - Characterization of a Desktop Grid Project as a Queueing System
+AU  - Ivashko, Evgeny
+AU  - Nikitina, Natalia
+T2  - Supercomputing (RuSCDays 2024)
+T3  - Lecture Notes in Computer Science
+AB  - Scalability is one of the most valuable features of the Desktop Grid concept. The master-worker computing model allows to gather huge computing resources with a single server. But still having in mind the quality of service, there are limits on the number of computing nodes that can be supported. In this paper, we consider a Desktop Grid as a queueing system. We construct a mathematical model and list the main quality-of-service characteristics. Using the log data of a volunteer computing project SiDock@home, we evaluate steady-state performance characteristics of the real-world project and estimate its peak performance and quality of service.
+C1  - Cham
+DA  - 2024/09/23/
+PY  - 2024
+DO  - 10.1007/978-3-031-78462-0_3
+VL  - 15407
+SP  - 32
+EP  - 43
+LA  - en
+PB  - Springer Nature Switzerland
+SN  - 978-3-031-78461-3 978-3-031-78462-0
+UR  - https://link.springer.com/chapter/10.1007/978-3-031-78462-0_3
+N1  - <p>The publisher's chapter abstract explicitly says the study uses SiDock@home log data to evaluate steady-state performance, peak performance, and quality of service.</p>
+KW  - Distributed computing
+KW  - BOINC
+KW  - Desktop Grid
+KW  - Queueing theory
+KW  - SiDock@home
+ER  - 
+
+TY  - JOUR
+TI  - In silico determination of novel SARS-CoV-2 envelope protein ion channel inhibitors
+AU  - Kobe, Nina
+AU  - Dreisewerd, Lennart
+AU  - Pavlin, Matic
+AU  - Kogovšek, Polona
+AU  - Podlipnik, Črtomir
+AU  - Grošelj, Uroš
+AU  - Lukšič, Miha
+T2  - Computational and Structural Biotechnology Journal
+AB  - The SARS-CoV-2 envelope protein (2-Epro), a viroporin crucial for viral pathogenesis, is a promising target for antiviral drug development as it is highly conserved and functionally important. In this study, a high-throughput virtual screening of nearly one billion compounds was performed, followed by rigorous filtering and re-docking. Eight best-scoring and chemically versatile lead candidates were identified. In molecular dynamics simulations, three of these ligands showed stable protein-ligand complexes occupying the 2-Epro channel pore. Among these, ZINC001799167680 (L3) and ZINC001081252239 (L2) exhibited the strongest binding affinity, with key interactions at residues ASN15, THR11 and GLU8 identified by Molecular Mechanics Poisson-Boltzmann Surface Area analysis. All ligands were compared with the known inhibitor rimantadine and showed stronger binding to the protein.
+DA  - 2025/06/26/
+PY  - 2025
+DO  - 10.1016/j.csbj.2025.06.036
+VL  - 27
+SP  - 2823
+EP  - 2831
+UR  - https://www.sidock.si/sidock/papers/paper_CSBJ_2025.pdf
+N1  - <p>SiDock@home's official publications page explicitly states that this study used its compound database, CmDock software, docking protocol, and part of the project's results. The full article describes the near-billion-compound screening and subsequent filtering, redocking, and molecular-dynamics analyses.</p>
+KW  - Virtual screening
+KW  - Molecular docking
+KW  - SARS-CoV-2
+KW  - SiDock@home
+KW  - Envelope protein
+ER  - 
+
+TY  - CONF
+TI  - SiDock@home as a Citizen Science and Open Science Project Towards Novel Active Compounds Against SARS-CoV-2
+AU  - Jukić, Marko
+AU  - Kukushkina, Natalia
+AU  - Iskrić, Mitja Vovk
+AU  - Mlakar, Til
+AU  - Podlipnik, Črtomir
+T3  - Citizen Science for Health 2025: Book of Abstracts
+AB  - SiDock@home is an international volunteer desktop-grid computing citizen science project focused on accelerating drug discovery through large-scale virtual screening. The project employs the BOINC platform to distribute computational work and uses molecular docking via CmDock to identify new active compounds.
+C1  - Zurich
+DA  - 2025/11/06/
+PY  - 2025
+SP  - 30
+LA  - en
+UR  - https://www.sidock.si/sidock/papers/abstract_cs4health_2025.pdf
+N1  - <p>SiDock@home lists this conference poster abstract on its official publications page. The abstract itself identifies SiDock@home, its volunteer desktop-grid and BOINC computing, CmDock, and the project's virtual-screening work.</p>
+ER  - 
+
+TY  - CONF
+TI  - SiDock@home: Citizen Science and Open Science for Computational Drug Discovery Against SARS-CoV-2
+AU  - Podlipnik, Črtomir
+AU  - Kukushkina, Natalia
+AU  - Iskrić, Mitja V.
+AU  - Mlakar, Til
+AU  - Jukić, Marko
+T2  - Citizen Science for Health 2025 (CS4Health2025)
+T3  - Proceedings of Science
+AB  - SiDock@home is an international citizen-science and open-science project that uses volunteer computers for computational drug discovery. Its first mission supported the search for new active compounds against SARS-CoV-2. The project is based on BOINC, which allows volunteers to donate unused computing power from personal computers. This computing power is used for molecular docking. Scientifically, the project screens very large molecular libraries and reduces them to smaller sets of compounds for further study.
+DA  - 2026/06/30/
+PY  - 2026
+DO  - 10.22323/1.524.0031
+VL  - 524
+SP  - 31
+LA  - en
+PB  - SISSA Medialab
+UR  - https://pos.sissa.it/524/031
+N1  - <p>The six-page Proceedings of Science full text identifies SiDock@home and BOINC, describes its volunteer-computing screening workflow and project mission, and discusses the scientific and citizen-science role of its computed screening.</p>
+KW  - BOINC
+KW  - Volunteer computing
+KW  - Drug discovery
+KW  - Molecular docking
+KW  - Citizen science
+KW  - Open science
 ER  - 
 
