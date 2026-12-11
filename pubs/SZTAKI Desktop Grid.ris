@@ -1,40 +1,3 @@
-TY  - JOUR
-TI  - Exhaustive search methods for CNS polynomials
-AU  - Burcsi, Péter
-AU  - Kovács, Attila
-T2  - Monatshefte für Mathematik
-DA  - 2008///
-PY  - 2008
-DO  - 10.1007/s00605-008-0005-y
-VL  - 155
-IS  - 3-4
-SP  - 421
-EP  - 430
-J2  - Monatshefte für Mathematik
-N1  - <div data-schema-version="9"><p>The article describes exhaustive searches for CNS polynomials; the accessible full text lists the SZTAKI Desktop Grid website as a reference. Article: https://link.springer.com/article/10.1007/s00605-008-0005-y</p>
-</div>
-ER  - 
-
-TY  - JOUR
-TI  - SZTAKI Desktop Grid (SZDG): A Flexible and Scalable Desktop Grid System
-AU  - Kacsuk, Péter
-AU  - Kovács, József
-AU  - Farkas, Zoltán
-AU  - Marosi, Attila Csaba
-AU  - Gombás, Gábor
-AU  - Balaton, Zoltán
-T2  - Journal of Grid Computing
-DA  - 2009///
-PY  - 2009
-DO  - 10.1007/s10723-009-9139-y
-VL  - 7
-IS  - 4
-SP  - 439
-EP  - 461
-J2  - Journal of Grid Computing
-N1  - <p>This paper describes the SZTAKI Desktop Grid system itself (including its design and capabilities); it should be distinguished from papers reporting scientific results computed on the grid. Bibliographic metadata: https://link.springer.com/article/10.1007/s10723-009-9139-y</p>
-ER  - 
-
 TY  - CONF
 TI  - Exploring University Classes in Nonequilibrium Systems on SZTAKI Desktop Grid
 AU  - Kovács, József
@@ -47,6 +10,39 @@ PY  - 2010
 SP  - 13
 EP  - 17
 PB  - EnterTheGrid
-N1  - <p>Proceedings text verifies that UC-Explorer was deployed on the public SZTAKI Desktop Grid BOINC project for the nonequilibrium lattice-gas simulations; it describes seeded runs and chained work units for long computations. Proceedings contents list this paper on pp. 13-17 and give the authors as Kovács, Ódor, Marosi and Kornafeld. Source: https://www.academia.edu/1554723/Exploring_University_Classes_in_Nonequilibrium_Systems_on_SZTAKI_Desktop_Grid ; repository listing: https://eprints.sztaki.hu/view/subjects/QA75/2010.html</p>
+N1  - <div data-schema-version="9"><p>Proceedings text explicitly describes UC-Explorer deployed on the public SZTAKI Desktop Grid BOINC project for nonequilibrium lattice-gas simulations, including seeded runs and chained work units for long computations. Source/full-text listing: https://www.academia.edu/1554723/Exploring_University_Classes_in_Nonequilibrium_Systems_on_SZTAKI_Desktop_Grid ; repository listing: https://eprints.sztaki.hu/view/subjects/QA75/2010.html</p>
+</div>
+ER  - 
+
+TY  - JOUR
+TI  - Computing Extremely Large Values of the Riemann Zeta Function
+AU  - Tihanyi, Norbert
+AU  - Kovács, Attila
+AU  - Kovács, József
+T2  - Journal of Grid Computing
+DA  - 2017///
+PY  - 2017
+DO  - 10.1007/s10723-017-9416-0
+VL  - 15
+SP  - 527
+EP  - 534
+J2  - Journal of Grid Computing
+N1  - <div data-schema-version="9"><p>Publisher abstract states, “The computation environment was served by the SZTAKI Desktop Grid ... and the ATLAS supercomputing cluster,” and reports the largest known Riemann zeta value through the end of 2016. https://link.springer.com/article/10.1007/s10723-017-9416-0</p>
+</div>
+ER  - 
+
+TY  - CONF
+TI  - Computation Results of the Riemann Zeta Search Project
+AU  - Tihanyi, Norbert
+AU  - Kovács, Attila
+T2  - Proceedings of the 20th International Symposium on Symbolic and Numeric Algorithms for Scientific Computing (SYNASC 2018)
+DA  - 2018///
+PY  - 2018
+DO  - 10.1109/SYNASC.2018.00024
+SP  - 75
+EP  - 79
+PB  - IEEE
+N1  - <div data-schema-version="9"><p>IEEE abstract says, “The computation environment was served by the SZTAKI Desktop Grid,” and reports 5,597,001 candidates plus the largest known values. Bibliographic pages 75-79 verified via dblp. https://ieeexplore.ieee.org/document/8750718 ; https://dblp.org/rec/conf/synasc/TihanyiK18</p>
+</div>
 ER  - 
 
