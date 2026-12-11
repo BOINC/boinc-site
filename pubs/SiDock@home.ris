@@ -53,7 +53,8 @@ LA  - en
 PB  - Springer International Publishing
 SN  - 978-3-030-86582-5
 UR  - https://link.springer.com/chapter/10.1007/978-3-030-86582-5_1
-N1  - <p>The full text thanks participants in the COVID.SI community and gives the sidock.si URL. SiDock@home also lists this chapter on its official publications page; the chapter's main text describes in-silico mutagenesis and molecular-dynamics analyses rather than explicitly identifying a BOINC computation.</p>
+N1  - <div data-schema-version="9"><p>The full text thanks participants in the COVID.SI community and gives the sidock.si URL. SiDock@home also lists this chapter on its official publications page.</p>
+</div>
 KW  - Drug design
 KW  - COVID-19
 KW  - Point mutation
@@ -159,26 +160,6 @@ KW  - SARS-CoV-2
 KW  - Virtual drug screening
 ER  - 
 
-TY  - CHAP
-TI  - Congestion Game Scheduling Implementation for High-Throughput Virtual Drug Screening Using BOINC-Based Desktop Grid
-AU  - Nikitina, Natalia
-AU  - Ivashko, Evgeny
-AU  - Tchernykh, Andrei
-T2  - Parallel Computing Technologies
-A2  - Malyshkin, Victor
-CY  - Cham
-DA  - 2017///
-PY  - 2017
-DO  - 10.1007/978-3-319-62932-2_46
-VL  - 10421
-SP  - 480
-EP  - 491
-PB  - Springer International Publishing
-SN  - 978-3-319-62931-5 978-3-319-62932-2
-UR  - https://link.springer.com/chapter/10.1007/978-3-319-62932-2_46
-N1  - <p>The full chapter discusses BOINC and volunteer computing and presents a BOINC-based Desktop Grid scheduling implementation for virtual screening. Its experiments are simulations with GDB-9 molecules and 64 modeled nodes; the paper's implementation discussion identifies the Karelian Research Center Enterprise Desktop Grid rather than SiDock@home.</p>
-ER  - 
-
 TY  - CONF
 TI  - HiTViSc: High-Throughput Virtual Screening as a Service
 AU  - Nikitina, Natalia
@@ -250,6 +231,7 @@ VL  - 27
 SP  - 2823
 EP  - 2831
 UR  - https://www.sidock.si/sidock/papers/paper_CSBJ_2025.pdf
+L1  - https://www.sidock.si/sidock/papers/paper_CSBJ_2025.pdf
 N1  - <p>SiDock@home's official publications page explicitly states that this study used its compound database, CmDock software, docking protocol, and part of the project's results. The full article describes the near-billion-compound screening and subsequent filtering, redocking, and molecular-dynamics analyses.</p>
 KW  - Virtual screening
 KW  - Molecular docking
@@ -273,6 +255,7 @@ PY  - 2025
 SP  - 30
 LA  - en
 UR  - https://www.sidock.si/sidock/papers/abstract_cs4health_2025.pdf
+L1  - https://www.sidock.si/sidock/papers/abstract_cs4health_2025.pdf
 N1  - <p>SiDock@home lists this conference poster abstract on its official publications page. The abstract itself identifies SiDock@home, its volunteer desktop-grid and BOINC computing, CmDock, and the project's virtual-screening work.</p>
 ER  - 
 
@@ -294,6 +277,7 @@ SP  - 31
 LA  - en
 PB  - SISSA Medialab
 UR  - https://pos.sissa.it/524/031
+L1  - https://pos.sissa.it/524/031/pdf
 N1  - <p>The six-page Proceedings of Science full text identifies SiDock@home and BOINC, describes its volunteer-computing screening workflow and project mission, and discusses the scientific and citizen-science role of its computed screening.</p>
 KW  - BOINC
 KW  - Volunteer computing
