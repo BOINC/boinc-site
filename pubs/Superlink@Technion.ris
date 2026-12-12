@@ -4,70 +4,64 @@ AU  - Silberstein, Mark
 AU  - Sharov, Artyom
 AU  - Geiger, Dan
 AU  - Schuster, Assaf
-T2  - the Conference
-C1  - Portland, Oregon
-C3  - Proceedings of the Conference on High Performance Computing Networking, Storage and Analysis - SC '09
-DA  - 2009///
+T2  - Proceedings of the Conference on High Performance Computing Networking, Storage and Analysis
+C1  - Portland, Oregon, USA
+DA  - 2009/11/14/
 PY  - 2009
 DO  - 10.1145/1654059.1654071
-DP  - DOI.org (Crossref)
 SP  - 1
+EP  - 12
 LA  - en
-PB  - ACM Press
+PB  - ACM
 SN  - 978-1-60558-744-8
-ST  - GridBot
-UR  - http://dl.acm.org/citation.cfm?doid=1654059.1654071
-Y2  - 2022/12/28/18:31:27
+UR  - https://doi.org/10.1145/1654059.1654071
+N1  - <p>The paper reports GridBot's production workload on 25,000 hosts, including 15,000 from the Superlink@Technion community grid. Its full text identifies BOINC-managed community grids and cites the Superlink@Technion community grid and GridBot monitoring pages.</p>
 ER  - 
 
 TY  - CONF
 TI  - Building an Online Computing Service over Volunteer Grid Resources
 AU  - Silberstein, Mark
-T2  - 2011 IEEE International Symposium on Parallel and Distributed Processing Workshops and Phd Forum
-AB  - Volunteer computing grids have traditionally been used for massively parallel workloads, such as processing data from large scientific experiments. We argue that the domain of volunteer grids can be extended well beyond this specific niche, by enhancing them with built-in mechanisms for integration with with standard clusters, grids and clouds, to compensate for unexpected fluctuations in resource availability and quality of service. The resulting capabilities for on-demand dynamic expansion of the resource pool, together with sophisticated scheduling mechanisms will turn volunteer grids into a powerful execution platform for on-line interactive computing services. We will show our experience with the GridBoT system, which implements these ideas. GridBoT is part of a production high performance online service for genetic linkage analysis, called Super link-online. The system enables anyone with the Internet access to submit genetic data, and easily and quickly analyze it as if using a supercomputer. The analyses are automatically parallelized and executed via GridBoT on over 45,000 non-dedicated machines from the Superlink@Technion volunteer grid, as well as on 9 other grids and clouds, including the Amazon EC2. Since 2009 the system has served more than 300 geneticists from leading research institutions worldwide, and executed over 6500 different real analysis runs, with about 10 million tasks consumed over 420 CPU years.
-C3  - 2011 IEEE International Symposium on Parallel and Distributed Processing Workshops and Phd Forum
-DA  - 2011/05//
+T2  - 2011 IEEE International Symposium on Parallel and Distributed Processing Workshops and PhD Forum
+AB  - Volunteer computing grids have traditionally been used for massively parallel workloads, such as processing data from large scientific experiments. We argue that the domain of volunteer grids can be extended well beyond this specific niche, by enhancing them with built-in mechanisms for integration with standard clusters, grids and clouds, to compensate for unexpected fluctuations in resource availability and quality of service. The resulting capabilities for on-demand dynamic expansion of the resource pool, together with sophisticated scheduling mechanisms, will turn volunteer grids into a powerful execution platform for online interactive computing services. We will show our experience with the GridBoT system, which implements these ideas. GridBoT is part of a production high performance online service for genetic linkage analysis, called Superlink-Online. The system enables anyone with Internet access to submit genetic data, and easily and quickly analyze it as if using a supercomputer. The analyses are automatically parallelized and executed via GridBoT on over 45,000 non-dedicated machines from the Superlink@Technion volunteer grid, as well as on nine other grids and clouds, including Amazon EC2. Since 2009 the system has served more than 300 geneticists from leading research institutions worldwide, and executed over 6,500 different real analysis runs, with about 10 million tasks consumed over 420 CPU years.
+C1  - Anchorage, Alaska, USA
+C3  - Proceedings of the 2011 IEEE International Symposium on Parallel and Distributed Processing Workshops and PhD Forum
+DA  - 2011/05/16/
 PY  - 2011
 DO  - 10.1109/IPDPS.2011.352
 DP  - IEEE Xplore
 SP  - 1909
 EP  - 1917
-UR  - https://ieeexplore.ieee.org/document/6009064
-L2  - https://ieeexplore.ieee.org/document/6009064?reload=true&arnumber=6009064
-KW  - Communities
-KW  - Computers
-KW  - Dynamic scheduling
-KW  - Reliability
+LA  - en
+PB  - IEEE
+UR  - https://ieeexplore.ieee.org/document/6009064/
+N1  - <p>The abstract explicitly ties the reported service to the Superlink@Technion volunteer grid and reports operational analyses and task counts; the IEEE full-text page also describes volunteer computing grids in the article body.</p>
+KW  - Grid computing
 KW  - Resource management
-KW  - Servers
-KW  - Throughput
+KW  - Volunteer computing
+KW  - Dynamic scheduling
 ER  - 
 
 TY  - CONF
 TI  - Building an Online Domain-Specific Computing Service over Non-dedicated Grid and Cloud Resources: The Superlink-Online Experience
 AU  - Silberstein, Mark
 T2  - 2011 11th IEEE/ACM International Symposium on Cluster, Cloud and Grid Computing
-AB  - Linkage analysis is a statistical method used by geneticists in everyday practice for mapping disease-susceptibility genes in the study of complex diseases. An essential first step in the study of genetic diseases, linkage computations may require years of CPU time. The recent DNA sampling revolution enabled unprecedented sampling density, but made the analysis even more computationally demanding. In this paper we describe a high performance online service for genetic linkage analysis, called Super link-online. The system enables anyone with Internet access to submit genetic data and analyze it as easily and quickly as if using a supercomputer. The analyses are automatically parallelized and executed on tens of thousands distributed CPUs in multiple clouds and grids. The first version of the system, which employed up to 3,000 CPUs in UW Madison and Technion Condor pools, has been successfully used since 2006 by hundreds of geneticists worldwide, with over 40 citations in the genetics literature. Here we describe the second version, which substantially improves the scalability and performance of first: it uses over 45,000 non-dedicated hosts, in 10different grids and clouds, including EC2 and the Superlink@Technion community grid. Improved system performance is obtained through a virtual grid hierarchy with dynamic load balancing and multi-grid overlay via the Grid Bot system, parallel pruning of short tasks for overhead minimization, and cost-efficient use of cloud resources in reliability-critical execution periods. These enhancements enabled execution of many previously infeasible analyses, which can now be completed within a few hours. The new version of the system, in production since 2009, has completed over 6500 different runs of over 10 million tasks, with total consumption of 420 CPU years.
-C3  - 2011 11th IEEE/ACM International Symposium on Cluster, Cloud and Grid Computing
-DA  - 2011/05//
+AB  - Linkage analysis is a statistical method used by geneticists in everyday practice for mapping disease-susceptibility genes in the study of complex diseases. An essential first step in the study of genetic diseases, linkage computations may require years of CPU time. The recent DNA sampling revolution enabled unprecedented sampling density, but made the analysis even more computationally demanding. In this paper we describe a high performance online service for genetic linkage analysis, called Superlink-Online. The system enables anyone with Internet access to submit genetic data and analyze it as easily and quickly as if using a supercomputer. The analyses are automatically parallelized and executed on tens of thousands of distributed CPUs in multiple clouds and grids. The first version of the system, which employed up to 3,000 CPUs in UW Madison and Technion Condor pools, has been successfully used since 2006 by hundreds of geneticists worldwide, with over 40 citations in the genetics literature. Here we describe the second version, which substantially improves the scalability and performance of the first: it uses over 45,000 non-dedicated hosts in 10 different grids and clouds, including EC2 and the Superlink@Technion community grid. Improved system performance is obtained through a virtual grid hierarchy with dynamic load balancing and multi-grid overlay via the GridBot system, parallel pruning of short tasks for overhead minimization, and cost-efficient use of cloud resources in reliability-critical execution periods. These enhancements enabled execution of many previously infeasible analyses, which can now be completed within a few hours. The new version of the system, in production since 2009, has completed over 6,500 different runs of over 10 million tasks, with total consumption of 420 CPU years.
+C1  - Newport Beach, California, USA
+C3  - Proceedings of the 11th IEEE/ACM International Symposium on Cluster, Cloud and Grid Computing
+DA  - 2011/05/23/
 PY  - 2011
 DO  - 10.1109/CCGrid.2011.46
 DP  - IEEE Xplore
 SP  - 174
 EP  - 183
-ST  - Building an Online Domain-Specific Computing Service over Non-dedicated Grid and Cloud Resources
-UR  - https://ieeexplore.ieee.org/document/5948608
-KW  - Approximation algorithms
+LA  - en
+PB  - IEEE
+UR  - https://ieeexplore.ieee.org/document/5948608/
+N1  - <p>The abstract explicitly names the Superlink@Technion community grid among the non-dedicated production resources and reports results from the service's completed analyses and task workload.</p>
+KW  - Grid computing
 KW  - Cloud computing
-KW  - Communities
-KW  - Couplings
-KW  - Diseases
-KW  - Genetics
-KW  - Grid
-KW  - online computing services
-KW  - Runtime
-KW  - Servers
 KW  - Volunteer grids
+KW  - Genetic linkage analysis
 ER  - 
 
 TY  - CHAP
@@ -84,15 +78,85 @@ A2  - Romberg, Mathilde
 CY  - Berlin, Heidelberg
 DA  - 2007///
 PY  - 2007
-DP  - DOI.org (Crossref)
+DO  - 10.1007/978-3-540-69968-2_9
 VL  - 4360
 SP  - 110
 EP  - 123
 LA  - en
 PB  - Springer Berlin Heidelberg
 SN  - 978-3-540-69841-8
-UR  - http://link.springer.com/10.1007/978-3-540-69968-2_9
-Y2  - 2022/12/28/18:38:44
-L1  - https://www.cs.technion.ac.il/~dang/conf_papers/SilbersteinGS06.pdf
+UR  - https://doi.org/10.1007/978-3-540-69968-2_9
+L1  - https://link.springer.com/content/pdf/10.1007/978-3-540-69968-2_9.pdf
+N1  - <p>The full chapter presents Superlink-Online as a production genetic-linkage service that parallelizes analyses over thousands of non-dedicated computers and multiple opportunistic grids. It reports system measurements and a previously infeasible linkage analysis; reference [1] identifies the Superlink-Online system and portal.</p>
+ER  - 
+
+TY  - CONF
+TI  - Distributed system for genetic linkage analysis using EGEE and BOINC
+AU  - Silberstein, Mark
+AU  - Sharov, Artyom
+AU  - Schuster, Assaf
+AU  - Geiger, Dan
+T2  - 3rd EGEE User Forum
+AB  - The contribution describes a Superlink-Online genetic-linkage workflow that uses BOINC clients and a BOINC server to execute application jobs on EGEE resources. It reports execution of more than one million jobs on BIOMED virtual-organization CPUs using an average of 300 concurrently executing clients.
+C1  - Clermont-Ferrand, France
+C3  - 3rd EGEE User Forum: Book of Abstracts
+DA  - 2008/02/12/
+PY  - 2008
+SP  - 80
+LA  - en
+UR  - https://cds.cern.ch/record/1103667/files/egee-pub-2008-001.pdf
+L1  - https://indico.cern.ch/event/22351/book-of-abstracts.pdf
+N1  - <p>The full Book of Abstracts explicitly states that the system adopted BOINC, used BOINC clients and a BOINC server, and ran Superlink-Online linkage-analysis jobs; it reports over one million completed jobs and identifies the project portal for further information.</p>
+ER  - 
+
+TY  - JOUR
+TI  - A system for exact and approximate genetic linkage analysis of SNP data in large pedigrees
+AU  - Silberstein, Mark
+AU  - Weissbrod, Omer
+AU  - Otten, Lars
+AU  - Tzemach, Anna
+AU  - Anisenia, Andrei
+AU  - Shtark, Oren
+AU  - Tuberg, Dvir
+AU  - Galfrin, Eddie
+AU  - Gannon, Irena
+AU  - Shalata, Adel
+AU  - Borochowitz, Zvi U.
+AU  - Dechter, Rina
+AU  - Thompson, Elizabeth
+AU  - Geiger, Dan
+T2  - Bioinformatics
+AB  - The article presents Superlink-Online SNP, an online system for genetic linkage analysis, and demonstrates its capabilities using a large pedigree affected with metabolic syndrome. It describes parallel analyses executed on large collections of CPUs; the system deployment includes a worldwide desktop grid.
+DA  - 2013/01/15/
+PY  - 2013
+DO  - 10.1093/bioinformatics/bts658
+DP  - PubMed Central
+VL  - 29
+IS  - 2
+SP  - 197
+EP  - 205
+LA  - en
+UR  - https://pmc.ncbi.nlm.nih.gov/articles/PMC3546794/
+L1  - https://ics.uci.edu/~dechter/publications/r189.pdf
+N1  - <p>The full text describes the production deployment as employing about 50,000 computers in 130 countries and Figure 4 identifies the “Superlink@Technion worldwide desktop grid.” The paper also reports a genetic-analysis demonstration and cites the prior Superlink-Online work.</p>
+ER  - 
+
+TY  - JOUR
+TI  - AND/OR Branch-and-Bound on a Computational Grid
+AU  - Otten, Lars
+AU  - Dechter, Rina
+T2  - Journal of Artificial Intelligence Research
+AB  - The paper presents a parallel AND/OR Branch-and-Bound method for combinatorial optimization on computational grids and evaluates it empirically on hundreds of CPUs. The authors report integration of parallel AOBB into Superlink-Online, a genetic-linkage service that uses volunteered, non-dedicated computing resources distributed across multiple networks.
+DA  - 2017/07/17/
+PY  - 2017
+DO  - 10.1613/jair.5456
+VL  - 59
+SP  - 351
+EP  - 435
+LA  - en
+UR  - https://jair.org/index.php/jair/article/view/11069
+L1  - https://ics.uci.edu/~dechter/publications/r222.pdf
+N1  - <div data-schema-version="9"><p>The full text explicitly states that parallel AOBB was integrated into Superlink-Online and describes that system as incorporating volunteered, non-dedicated computers on geographically distributed networks.</p>
+</div>
 ER  - 
 
