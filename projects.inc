@@ -278,7 +278,7 @@ $astro_phys_chem = array(
             PROJ_KESSLER,
             'Kessler@home',
             'https://kesslerathome.org/',
-            'NASA Goddard Space Flight Center',
+            tra('Independent'),
             tra('Astrophysics'),
             tra('Simulate the debris environment in Low Earth Orbit (LEO)'),
             '',
