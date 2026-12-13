@@ -1,3 +1,26 @@
+TY  - JOUR
+TI  - 2P112 Protein Folding Simulation on Volunteer Computing
+AU  - Ando, Tadashi
+AU  - Kobayashi, Naoki
+AU  - Takeda, Masayuki
+AU  - Yamato, Ichiro
+T2  - Seibutsu Butsuri
+DA  - 2007/11/20/
+PY  - 2007
+DO  - 10.2142/biophys.47.S141_1
+DP  - J-STAGE
+VL  - 47
+IS  - supplement
+SP  - S141
+LA  - en
+PB  - The Biophysical Society of Japan
+SN  - 0582-4052, 1347-4219
+UR  - https://www.jstage.jst.go.jp/article/biophys/47/supplement/47_KJ00004833189/_article/-char/en
+Y2  - 2026/12/12/
+L4  - https://www.jstage.jst.go.jp/article/biophys/47/supplement/47_KJ00004833189/_pdf/-char/en
+N1  - <p>The authors tested force-field parameters in Brownian dynamics simulations on TANPAKU volunteers’ computers. They report on p. S141: “Folding reactions of peptides into native conformations were observed with certain parameter sets.”</p>
+ER  - 
+
 TY  - CHAP
 TI  - Brownian Dynamics Approach to Protein Folding
 AU  - Ando, Tadashi
@@ -9,14 +32,40 @@ A2  - Sasai, Masaki
 CY  - Berlin, Heidelberg
 DA  - 2007///
 PY  - 2007
+DO  - 10.1007/978-3-540-46375-7_19
 DP  - DOI.org (Crossref)
 SP  - 157
 EP  - 163
 LA  - en
 PB  - Springer Berlin Heidelberg
 SN  - 978-3-540-46373-3 978-3-540-46375-7
-UR  - http://link.springer.com/10.1007/978-3-540-46375-7_19
-Y2  - 2022/11/23/20:46:43
+UR  - https://link.springer.com/chapter/10.1007/978-3-540-46375-7_19
+Y2  - 2022/11/23/
+N1  - <p>On p. 162, Ando and Yamato name the TANPAKU protein structure prediction server, “in which many BD simulations are performed on distributed computing platform.” Reference 5 is their 2005 Molecular Simulation study of two model peptides. TANPAKU lists this chapter under 2007: https://web.archive.org/web/20080403103545/http://issofty17.is.noda.tus.ac.jp/doc/papers.html</p>
+ER  - 
+
+TY  - JOUR
+TI  - 2P060 Protein Structure Prediction on Distributed Computing
+AU  - Ando, Tadashi
+AU  - Yamato, Ichiro
+AU  - Kobayashi, Naoki
+AU  - Asahi, Yuuya
+AU  - Takeda, Masayuki
+T2  - Seibutsu Butsuri
+DA  - 2005/10/19/
+PY  - 2005
+DO  - 10.2142/biophys.45.S134_4
+DP  - J-STAGE
+VL  - 45
+IS  - supplement
+SP  - S134
+LA  - ja
+PB  - The Biophysical Society of Japan
+SN  - 0582-4052, 1347-4219
+UR  - https://www.jstage.jst.go.jp/article/biophys/45/supplement/45_KJ00004155382/_article/-char/en/
+Y2  - 2026/12/12/
+L4  - https://www.jstage.jst.go.jp/article/biophys/45/supplement/45_KJ00004155382/_pdf/-char/en
+N1  - <p>Abstract 2P060 (p. S134) identifies BOINC as the platform and reports successful predictions for a 13-residue α-helix, a 12-residue β-hairpin and a 20-residue β-sheet. The TANPAKU team describes the pilot on slide 6: “All simulations were performed on volunteered computers in Tokyo University of Science.” https://web.archive.org/web/20070824015846id_/http://issofty17.is.noda.tus.ac.jp/doc/Protein%20Structure%20Prediction%20on%20Distributed%20Computing.pdf</p>
 ER  - 
 
 TY  - JOUR
@@ -36,7 +85,8 @@ J2  - Molecular Simulation
 LA  - en
 SN  - 0892-7022, 1029-0435
 ST  - Free energy landscapes of two model peptides
-UR  - http://www.tandfonline.com/doi/abs/10.1080/08927020500183257
-Y2  - 2022/11/23/20:46:43
+UR  - https://www.tandfonline.com/doi/abs/10.1080/08927020500183257
+Y2  - 2022/11/23/
+N1  - <p>For both model peptides, “the folded states formed the most populated cluster.” Ando and Yamato cite this study in their 2007 chapter describing TANPAKU (ref. 5). The link is the Brownian dynamics method later used on BOINC; the project does not attribute these particular runs to volunteers. TANPAKU’s Papers page, 2005: https://web.archive.org/web/20080403103545/http://issofty17.is.noda.tus.ac.jp/doc/papers.html</p>
 ER  - 
 

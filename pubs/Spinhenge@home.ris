@@ -10,15 +10,23 @@ AU  - Matsuo, Akira
 AU  - Kindo, Koichi
 AU  - Müller, Achim
 AU  - Todea, Ana Maria
+T2  - Physical Review B
 AB  - Our measurements of the differential susceptibility dM/dH of the frustrated magnetic molecules Mo72Fe30 and Mo72Cr30 reveal a pronounced dependence on magnetic field (H) and temperature (T) in the low H - low T regime, contrary to the predictions of existing models. Excellent agreement with experiment is achieved upon formulating a nearest-neighbor classical Heisenberg model where the 60 nearest-neighbor exchange interactions in each molecule, rather than being identical as has been assumed heretofore, are described by a two-parameter probability distribution of values of the exchange constant. We suggest that the probability distribution provides a convenient phenomenological platform for summarizing the combined effects of multiple microscopic mechanisms that disrupt the idealized picture of a Heisenberg model based on a single value of the nearest-neighbor exchange constant.
-DA  - 2008///
+DA  - 2008/06/04/
 PY  - 2008
-DO  - 10.48550/ARXIV.0801.2065
-DP  - DOI.org (Datacite)
-UR  - https://arxiv.org/abs/0801.2065
-Y2  - 2022/11/23/20:30:27
-KW  - Atomic and Molecular Clusters (physics.atm-clus)
-KW  - FOS: Physical sciences
+DO  - 10.1103/PhysRevB.77.224409
+DP  - American Physical Society
+VL  - 77
+IS  - 22
+SP  - 224409
+UR  - https://doi.org/10.1103/PhysRevB.77.224409
+L1  - https://arxiv.org/pdf/0801.2065
+N1  - <p>The simulations were run on Spinhenge@home: "We also thank the thousands of volunteers participating in the public resource computing facility, Spinhenge@home [http://spin.fh-bielefeld.de]. The large-scale Monte Carlo simulations necessary for the present research were made possible due to the availability of their personal computers." The project itself announced the paper on its news page (16 January 2008) with the statement that "the results would not have been possible without help of Spinhenge@home", and the authors' conference talk of the same work (DPG Spring Meeting, Berlin, 28 February 2008; slides hosted at spin.fh-bielefeld.de) carries the same acknowledgment. Preprint: arXiv:0801.2065.</p>
+KW  - Volunteer computing
+KW  - Frustration
+KW  - Heisenberg model
+KW  - Magnetic molecules
+KW  - Molecular magnetism
 ER  - 
 
 TY  - JOUR
@@ -27,7 +35,8 @@ AU  - Rainey, Cameron
 AU  - Engelhardt, Larry
 AU  - Schröder, Christian
 AU  - Hilbig, Thomas
-AB  - Theoretical modeling of magnetic molecules traditionally involves the diagonalization of quantum Hamiltonian matrices. However, as the complexity of these molecules increases, the matrices become so large that this process becomes unusable. An additional challenge to this modeling is that many repetitive calculations must be performed, further increasing the need for computing power. Both of these obstacles can be overcome by using a quantum Monte Carlo (QMC) method and a distributed computing project. We have recently implemented a QMC method within the Spinhenge@home project, which is a Public Resource Computing (PRC) project where private citizens allow part-time usage of their PCs for scientific computing. The use of PRC for scientific computing will be described in detail, as well as how you can contribute to the project. See, e.g., L. Engelhardt, et. al., Angew. Chem. Int. Ed. 47, 924 (2008). C. Schröoder, in Distributed & Grid Computing - Science Made Transparent for Everyone. Principles, Applications and Supporting Communities. (Weber, M.H.W., ed., 2008). Project URL: http://spin.fh-bielefeld.de
+T2  - APS Southeastern Section Meeting Abstracts
+AB  - Theoretical modeling of magnetic molecules traditionally involves the diagonalization of quantum Hamiltonian matrices. However, as the complexity of these molecules increases, the matrices become so large that this process becomes unusable. An additional challenge to this modeling is that many repetitive calculations must be performed, further increasing the need for computing power. Both of these obstacles can be overcome by using a quantum Monte Carlo (QMC) method and a distributed computing project. We have recently implemented a QMC method within the Spinhenge@home project, which is a Public Resource Computing (PRC) project where private citizens allow part-time usage of their PCs for scientific computing. The use of PRC for scientific computing will be described in detail, as well as how you can contribute to the project. See, e.g., L. Engelhardt, et al., Angew. Chem. Int. Ed. 47, 924 (2008). C. Schröder, in Distributed & Grid Computing - Science Made Transparent for Everyone. Principles, Applications and Supporting Communities. (Weber, M.H.W., ed., 2008). Project URL: http://spin.fh-bielefeld.de
 DA  - 2008/10/01/
 PY  - 2008
 DP  - NASA ADS
@@ -35,7 +44,11 @@ VL  - 75
 SP  - HA.055
 ST  - QMC Goes BOINC
 UR  - https://ui.adsabs.harvard.edu/abs/2008APS..SES.HA055R
-Y2  - 2022/11/23/20:30:59
+N1  - <p>The abstract states that the authors "recently implemented a QMC method within the Spinhenge@home project, which is a Public Resource Computing (PRC) project where private citizens allow part-time usage of their PCs for scientific computing", and gives the project URL (http://spin.fh-bielefeld.de).</p>
+KW  - BOINC
+KW  - Magnetic molecules
+KW  - Public resource computing
+KW  - Quantum Monte Carlo
 ER  - 
 
 TY  - JOUR
@@ -43,14 +56,67 @@ TI  - How to use 100,000 PCs for studying magnetism
 AU  - Powell, George
 AU  - Engelhardt, Larry
 AU  - Hilbig, Thomas
-AU  - Schroder, Christian
-AB  - ``Public resource computing'' refers to the use of volunteered processing time on (otherwise idle) computer processors at remote locations. We have recently incorporated the use of public resource computing into quantum mechanical calculations that are relevant to the study of magnetic molecules. Specifically, these calculations make use of a ``quantum Monte Carlo'' method, allowing the simulation of systems that are much more complex than those that can be studied using more conventional techniques. In this talk, we will introduce the basic principles of both the calculation method and the use of public resource computing.
+AU  - Schröder, Christian
+T2  - APS Southeastern Section Meeting Abstracts
+AB  - "Public resource computing" refers to the use of volunteered processing time on (otherwise idle) computer processors at remote locations. We have recently incorporated the use of public resource computing into quantum mechanical calculations that are relevant to the study of magnetic molecules. Specifically, these calculations make use of a "quantum Monte Carlo" method, allowing the simulation of systems that are much more complex than those that can be studied using more conventional techniques. In this talk, we will introduce the basic principles of both the calculation method and the use of public resource computing.
 DA  - 2009/11/01/
 PY  - 2009
 DP  - NASA ADS
 VL  - 76
 SP  - NA.010
 UR  - https://ui.adsabs.harvard.edu/abs/2009APS..SES.NA010P
-Y2  - 2022/11/23/20:31:36
+N1  - <p>The talk reports results obtained through public resource computing with Spinhenge@home: "'Public resource computing' refers to the use of volunteered processing time on (otherwise idle) computer processors at remote locations. We have recently incorporated the use of public resource computing into quantum mechanical calculations that are relevant to the study of magnetic molecules", with the title referring to the roughly 100,000 volunteered computers of the Spinhenge@home project; the authors are the project's developers (Bielefeld) and its QMC implementers (Francis Marion University).</p>
+KW  - Volunteer computing
+KW  - Magnetic molecules
+KW  - Public resource computing
+KW  - Quantum Monte Carlo
+ER  - 
+
+TY  - JOUR
+TI  - Spin freezing and slow magnetization dynamics in geometrically frustrated magnetic molecules with exchange disorder
+AU  - Schröder, Christian
+AU  - Fang, Xikui
+AU  - Furukawa, Yuji
+AU  - Luban, Marshall
+AU  - Prozorov, Ruslan
+AU  - Borsa, Ferdinando
+AU  - Kumagai, Ken-ichi
+T2  - Journal of Physics: Condensed Matter
+AB  - We show that intramolecular exchange disorder recently found in the geometrically frustrated magnetic molecules {Mo72Fe30} and {Mo72Cr30} leads, in a classical Heisenberg model description, to spin freezing and slow magnetization dynamics reminiscent of spin glass behaviour. Also we suggest that our low temperature and low magnetic field nuclear magnetic resonance (NMR) measurements on {Mo72Fe30}, showing rapid and strong broadening of the proton line width on cooling below 600 mK, are evidence for a crossover from paramagnetic behaviour to a frozen spin configuration. Similar broadening is observed in {Mo72Cr30}. This observed effect is consistent with our theory of spin freezing and slow magnetization dynamics in these systems due to exchange disorder.
+DA  - 2010/05/05/
+PY  - 2010
+DO  - 10.1088/0953-8984/22/21/216007
+DP  - IOP Publishing
+VL  - 22
+IS  - 21
+SP  - 216007
+UR  - https://doi.org/10.1088/0953-8984/22/21/216007
+N1  - <p>The simulations extend the exchange-disorder model obtained with Spinhenge@home: the couplings are taken directly from the volunteer-computing study ("Using the probability distribution parameters as given in [10] the exchange couplings for the 60 nearest-neighbour pairs are chosen to be uniformly distributed..."), where Ref. [10] is Phys. Rev. B 77, 224409 (2008), whose authors thank "the thousands of volunteers participating in the public resource computing facility, Spinhenge@home" and state that "the large-scale Monte Carlo simulations necessary for the present research were made possible due to the availability of their personal computers". The large-scale classical Monte Carlo and spin-dynamics simulations reported here were carried out with the same project code.</p>
+KW  - Molecular magnetism
+KW  - Exchange disorder
+KW  - Monte Carlo simulation
+KW  - Spin freezing
+ER  - 
+
+TY  - CHAP
+TI  - Simulating Computationally Complex Magnetic Molecules
+AU  - Engelhardt, Larry
+AU  - Schröder, Christian
+T2  - Molecular Cluster Magnets
+A2  - Winpenny, Richard E. P.
+AB  - Review of the quantum Monte Carlo and classical spin-dynamics methods used to model magnetic molecules whose Hilbert spaces are far too large for matrix diagonalization, and of the physics obtained with them, including the competing spin phases and exchange disorder found in the Keplerate molecules {Mo72Fe30} and {Mo72Cr30}, metamagnetic phase transitions in magnetic polytopes, and critical slowing-down in Heisenberg magnetic molecules.
+DA  - 2011/10//
+PY  - 2011
+DO  - 10.1142/9789814322959_0006
+DP  - World Scientific
+VL  - 3
+SP  - 241
+EP  - 296
+UR  - https://doi.org/10.1142/9789814322959_0006
+N1  - <p>Book chapter by the scientific leads of Spinhenge@home (Schröder is the project's principal investigator; Engelhardt implemented the project's quantum Monte Carlo application). It reviews the large-scale classical Monte Carlo and spin-dynamics simulations performed on the project and the results they produced for {Mo72Fe30} and {Mo72Cr30}, i.e. the exchange-disorder and competing-spin-phase physics first reported in Phys. Rev. B 77, 224409 (2008), whose simulations ran on Spinhenge@home.</p>
+KW  - Magnetic molecules
+KW  - Molecular magnetism
+KW  - Quantum Monte Carlo
+KW  - Classical spin dynamics
 ER  - 
 

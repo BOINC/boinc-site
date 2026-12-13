@@ -1,5 +1,5 @@
 TY  - JOUR
-TI  - First SETI Observations with China’s Five-hundred-meter Aperture Spherical Radio Telescope (FAST)
+TI  - First SETI Observations with China's Five-hundred-meter Aperture Spherical Radio Telescope (FAST)
 AU  - Zhang, Zhi-Song
 AU  - Werthimer, Dan
 AU  - Zhang, Tong-Jie
@@ -31,7 +31,9 @@ J2  - ApJ
 SN  - 1538-4357
 UR  - https://iopscience.iop.org/article/10.3847/1538-4357/ab7376
 Y2  - 2022/12/07/02:14:08
-L1  - https://arxiv.org/pdf/2002.02130
+L1  - https://iopscience.iop.org/article/10.3847/1538-4357/ab7376/pdf
+L4  - https://arxiv.org/pdf/2002.02130
+N1  - <p>The paper text credits the Nebula offline data-analysis pipeline, "originally designed for use with SETI@home (Korpela et al. 2019b)", as a core part of the FAST SETI data reduction, and states that the team is considering recording raw time-domain data from all 38 signal chains of the FAST multi-beam receiver "which will allow us to send out the data to SETI@home volunteers for a more thorough and sensitive analysis." The sensitivity comparison given in the paper is based on the computing power "provided by the SETI@home volunteers" running the SETI@home client, and the acknowledgements credit "donations from the Friends of SETI@home".</p>
 ER  - 
 
 TY  - CONF
@@ -56,6 +58,7 @@ DP  - DOI.org (Crossref)
 SP  - 96060B
 UR  - http://proceedings.spiedigitallibrary.org/proceeding.aspx?doi=10.1117/12.2188619
 Y2  - 2022/12/07/02:14:22
+N1  - <p>Status and forward-planning paper for the SETI@home project itself. The published abstract describes the growth of the SETI@home client since its 1999 public release, the use of personal computers "one thousand times faster than those available in 1999" together with GPUs, and improvements in the volunteer-facing software, data sources and candidate identification.</p>
 ER  - 
 
 TY  - JOUR
@@ -76,6 +79,7 @@ LA  - en
 SN  - 0084-6597, 1545-4495
 UR  - https://www.annualreviews.org/doi/10.1146/annurev-earth-040809-152348
 Y2  - 2022/12/07/02:14:40
+N1  - <p>Review article on volunteer computing whose two named subjects are SETI@home and BOINC. The abstract describes BOINC as "the dominant infrastructure for volunteer computing" and describes it and its projects in depth, with SETI@home as the illustrative example of a public-resource computing project.</p>
 ER  - 
 
 TY  - CHAP
@@ -93,6 +97,7 @@ PB  - Springer Berlin Heidelberg
 SN  - 978-3-642-13195-0 978-3-642-13196-7
 UR  - http://link.springer.com/10.1007/978-3-642-13196-7_11
 Y2  - 2022/12/07/02:15:01
+N1  - <p>Chapter-length account of distributed processing in SETI. The publisher's abstract states that "The SETI@home project, managed by myself and a group of researchers at the Space Sciences Laboratory of the University of California, Berkeley, was the first attempt to use large-scale distributed computing to solve the problems of performing a sensitive search for narrow band radio signals from extraterrestrial civilizations", and that its follow-on Astropulse likewise runs on volunteered computing capacity.</p>
 ER  - 
 
 TY  - JOUR
@@ -113,6 +118,8 @@ DO  - 10.48550/ARXIV.1108.3134
 DP  - DOI.org (Datacite)
 UR  - https://arxiv.org/abs/1108.3134
 Y2  - 2022/12/07/02:15:45
+L1  - http://arxiv.org/pdf/1108.3134v2
+N1  - <p>Full text states that "SETI@home uses the desktop computers of volunteers to analyze over 160 TB of data taken at Arecibo", that "Over 6 million volunteers have run SETI@home during its 10 year history", and that "SETI@home has clearly shown the viability of volunteer based distributed computing", leading the group to develop BOINC (Berkeley Open Infrastructure for Network Computing) so that other applications can use the same volunteer capacity. Published as Proc. SPIE 8152, 815212 (2011), DOI 10.1117/12.894066.</p>
 KW  - FOS: Physical sciences
 KW  - FOS: Computer and information sciences
 KW  - Distributed, Parallel, and Cluster Computing (cs.DC)
@@ -136,6 +143,8 @@ DO  - 10.48550/ARXIV.1109.1595
 DP  - DOI.org (Datacite)
 UR  - https://arxiv.org/abs/1109.1595
 Y2  - 2022/12/07/02:15:59
+L1  - http://arxiv.org/pdf/1109.1595v1
+N1  - <p>The paper describes the post-processing of results produced by volunteer computing: Arecibo data "are sent via the Internet to the personal computers of volunteers who have donated their computers' idle time toward this search", and the 4.2 billion candidate signals analysed here were produced by those volunteers' machines.</p>
 KW  - FOS: Physical sciences
 KW  - Instrumentation and Methods for Astrophysics (astro-ph.IM)
 ER  - 
@@ -153,7 +162,7 @@ AU  - Bankay, Robert
 AU  - Anderson, David
 AU  - Werthimer, Dan
 T2  - Symposium - International Astronomical Union
-AB  - The SETI@home project has recently completed its third year of active data analysis. Over 4 million volunteers have joined the search, providing a combined total of over 1 million CPU-years of processing power. SETI@home performs a sensitive search for extraterrestrial signals in a 2.5 MHz band centered on 1420 MHz. SETI@home searches a wide parameter space including 14 octaves of signal bandwidth and 15 octaves of pulse period with Doppler drift corrections from −50 Hz/s to +50 Hz/s. We will briefly describe the SETI@home project and the algorithms used in the SETI@home client. We will describe the post-processing methods we use to reject RFI and select candidate signals from the nearly 4 billion “hits” returned by SETI@home clients.
+AB  - The SETI@home project has recently completed its third year of active data analysis. Over 4 million volunteers have joined the search, providing a combined total of over 1 million CPU-years of processing power. SETI@home performs a sensitive search for extraterrestrial signals in a 2.5 MHz band centered on 1420 MHz. SETI@home searches a wide parameter space including 14 octaves of signal bandwidth and 15 octaves of pulse period with Doppler drift corrections from −50 Hz/s to +50 Hz/s. We will briefly describe the SETI@home project and the algorithms used in the SETI@home client. We will describe the post-processing methods we use to reject RFI and select candidate signals from the nearly 4 billion "hits" returned by SETI@home clients.
 DA  - 2004///
 PY  - 2004
 DO  - 10.1017/S0074180900193635
@@ -168,6 +177,8 @@ ST  - Three Years of SETI@home
 UR  - https://www.cambridge.org/core/product/identifier/S0074180900193635/type/journal_article
 Y2  - 2022/12/07/02:16:11
 L1  - https://www.cambridge.org/core/services/aop-cambridge-core/content/view/37096B9EEE6B49A6B0027450A9DC0343/S0074180900193635a.pdf/div-class-title-three-years-of-seti-home-a-status-report-div.pdf
+L1  - https://www.cambridge.org/core/services/aop-cambridge-core/content/view/37096B9EEE6B49A6B0027450A9DC0343/S0074180900193635a.pdf/div-class-title-three-years-of-seti-home-a-status-report-div.pdf
+N1  - <p>Full text reports that "Over 4 million volunteers have joined the search, providing a combined total of over 1 million CPU-years of processing power", describes the algorithms executed by the SETI@home client on volunteers' machines, and presents the analysis of the ~4 billion hits "returned by SETI@home clients".</p>
 ER  - 
 
 TY  - CHAP
@@ -192,6 +203,7 @@ PB  - Springer-Verlag
 SN  - 978-3-540-40179-7
 UR  - http://link.springer.com/10.1007/10857580_44
 Y2  - 2022/12/07/02:16:47
+N1  - <p>The paper proposes to "mine the 50 Tbyte SETI@home Data Archive" for dispersed radio pulses, refers to the project as "the SETI@home screensaver initiative" whose data archive "provides tremendous opportunities for collateral research", and states that the problem is "eminently parallel in nature, and a distributed approach similar to the SETI@home screensaver system is a likely solution", with "distributed computing paradigms ... under examination, such as Grid and BOINC" (Berkeley Open Infrastructure for Network Computing, footnote 1).</p>
 ER  - 
 
 TY  - JOUR
@@ -217,6 +229,8 @@ SN  - 0001-0782, 1557-7317
 ST  - SETI@home
 UR  - https://dl.acm.org/doi/10.1145/581571.581573
 Y2  - 2022/12/07/02:17:20
+L1  - https://dl.acm.org/doi/pdf/10.1145/581571.581573?download=true
+N1  - <p>The canonical description of SETI@home as a public-resource/volunteer computing project: "Millions of computer owners worldwide contribute computer time to the search for extraterrestrial intelligence, performing the largest computation ever." The paper documents the volunteer computing architecture (work units, client software on participants' machines, result validation) that later became BOINC.</p>
 ER  - 
 
 TY  - CONF
@@ -245,6 +259,7 @@ EP  - 109
 ST  - Berkeley radio and optical SETI programs
 UR  - http://proceedings.spiedigitallibrary.org/proceeding.aspx?articleid=901650
 Y2  - 2022/12/07/02:17:50
+N1  - <p>The abstract states that "SETIhome uses desktop computers of over a million volunteers to analyse 40 Terabytes of data from Arecibo Observatory", describing it as "the largest supercomputer on the planet, currently averaging 20 Teraflops".</p>
 ER  - 
 
 TY  - BOOK
@@ -258,9 +273,11 @@ AU  - Anderson, David
 AB  - We are now developing an innovative SETI project involving massively parallel computation on desktop computers scattered around the world. The public will be uniquely involved in a real scientific project. Individuals will download a screensaver program that will not only provide the usual attractive graphics when their computer is idle, but will also perform sophisticated analysis of SETI data using the host computer. The data are tapped off Project SERENDIP IV's receiver and SETI survey operating on the 305-m-diameter Arecibo radio telescope. We make a continuous tape-recording of a 2-MHz bandwidth signal centered on the 21-cm H I line. The data on these tapes are then preliminarily screened and parceled out by a server that supplies small chunks of data over the Internet to clients possessing the screen-saver software. After the client computer has automatically analyzed a complete chunk of data a report on the best candidate signals is sent back to the server, whereupon a new chunk of data is sent out. If 50,000-100,000 customers can be achieved, the computing power will be equivalent to a substantial fraction of atypical supercomputer, and the project will cover a volume of parameter space comparable to that of SERENDIP IV.
 DA  - 1997/01/01/
 PY  - 1997
+DO  - 10.1017/S0252921100015311
 DP  - NASA ADS
 UR  - https://ui.adsabs.harvard.edu/abs/1997abos.conf..729S
 Y2  - 2022/12/07/02:18:02
+N1  - <p>This is the founding proposal for the project that became SETI@home: a screensaver program performing SETI signal analysis on "desktop computers scattered around the world", with Arecibo/SERENDIP IV data parcelled out by a server "over the Internet" to clients, and results returned to the server - the volunteer computing model on which BOINC is based.</p>
 KW  - Computer Graphics
 KW  - Computer Programs
 KW  - Massively Parallel Processors
@@ -271,7 +288,7 @@ KW  - Space Sciences (General)
 KW  - Tape Recorders
 ER  - 
 
-TY  - GEN
+TY  - JOUR
 TI  - SETI@home: Data Acquisition and Front-End Processing
 AU  - Korpela, Eric J.
 AU  - Anderson, David P.
@@ -290,13 +307,14 @@ UR  - http://arxiv.org/abs/2506.14718
 Y2  - 2025/06/25/12:57:09
 L1  - http://arxiv.org/pdf/2506.14718v1
 L2  - https://arxiv.org/abs/2506.14718
+L4  - http://arxiv.org/pdf/2506.14718v1
+N1  - <p>Full text: "time-domain data is distributed over the Internet to > 10^5 volunteered home computers, which analyze it"; keywords list "Volunteer Computing" and "Distributed Computing"; the acknowledgements state that "Millions of SETI@home volunteers supplied computing power for front-end data processing." Published in The Astronomical Journal 170, 112 (2025), DOI 10.3847/1538-3881/ade5a7.</p>
 KW  - Computer Science - Distributed, Parallel, and Cluster Computing
 KW  - Astrophysics - Instrumentation and Methods for Astrophysics
 KW  - Physics - Data Analysis, Statistics and Probability
-T2  - The Astronomical Journal
 ER  - 
 
-TY  - GEN
+TY  - JOUR
 TI  - SETI@home: Data Analysis and Findings
 AU  - Anderson, David P.
 AU  - Korpela, Eric J.
@@ -312,10 +330,11 @@ PB  - arXiv
 ST  - SETI@home
 UR  - https://arxiv.org/abs/2506.14737
 Y2  - 2025/06/25/12:59:59
+L1  - http://arxiv.org/pdf/2506.14737v1
+N1  - <p>Full text states that the compute-intensive first-stage processing "was done using the Berkeley Open Infrastructure for Network Computing (BOINC) volunteer computing system ... with a pool of several hundred thousand home computers", and lists "Volunteer Computing" and "Distributed Computing" among its keywords. Published in The Astronomical Journal 170, 111 (2025), DOI 10.3847/1538-3881/ade5ab.</p>
 KW  - FOS: Physical sciences
 KW  - Instrumentation and Methods for Astrophysics (astro-ph.IM)
 KW  - Data Analysis, Statistics and Probability (physics.data-an)
-T2  - The Astronomical Journal
 ER  - 
 
 TY  - CONF
@@ -344,5 +363,7 @@ ST  - SETI with Help from Five Million Volunteers
 UR  - https://ui.adsabs.harvard.edu/abs/2009ASPC..420..431K
 Y2  - 2025/06/25/19:13:03
 L1  - https://ui.adsabs.harvard.edu/link_gateway/2009ASPC..420..431K/ARTICLE
+L4  - https://ui.adsabs.harvard.edu/link_gateway/2009ASPC..420..431K/ARTICLE
+N1  - <p>Full text states that "SETI@home uses desktop computers [of] volunteers to analyze over 100 TB of data taken at Arecibo" and that "Over 5 million volunteers have run SETI@home". It also describes the BOINC volunteer infrastructure that the group developed ("an infrastructure dubbed BOINC (Berkeley Open Infrastructure for Network Computing)") as the basis for running Astropulse on volunteers' personal computers.</p>
 ER  - 
 
