@@ -87,7 +87,7 @@ function ordered_display($areas, $sort) {
             ),
             $cat_title,
             tra("Area"),
-            tra("Sponsor"),
+            tra("Affiliation"),
             tra("Supported platforms"),
         ),
         null,

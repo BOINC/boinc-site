@@ -40,6 +40,7 @@ The project web site must say:
 <li> What specific computing is being done?
 <li> What are the goals of this computing?
 <li> What will be done with the computational results?  Who owns them?
+<li> What organization or individuals operate the project?
 </ul>
 <p>
 We are skeptical.
@@ -56,14 +57,20 @@ including BOINC's security mechanisms.
 <li> Its admins actively participate in the project's message boards.
 <li> Its staff have demonstrated expertise (e.g. research publications)
 in the area of computing.
-
 </ul>
+
+<h2>AI-generated applications</h2>
+<ul>
+<li> Applications can be developed using AI,
+as long as the developers are experienced programmers,
+and they inspect and understand the code.
+You'll need to convince us of this.
+</ul>
+
 <h2>Non-factors</h2>
 <ul>
 <li> Projects can be operated by for-profit companies or by individuals.
 <li> Applications don't have to be open-source.
-<li> Applications can be developed using AI,
-as long as the developers inspect and understand the code.
 
 </ul>
     ";
