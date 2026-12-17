@@ -22,6 +22,11 @@ $head_extra = '<style>
         overflow: auto;
     }
 }
+@media screen and (min-width: 768px) {
+    .projects-list {
+        display: contents;
+    }
+}
 @media screen and (min-height: 480px) {
     .projects-list th {
         position: sticky;
