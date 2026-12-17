@@ -22,11 +22,6 @@ $head_extra = '<style>
         overflow: auto;
     }
 }
-@media screen and (min-width: 768px) {
-    .projects-list {
-        display: contents;
-    }
-}
 @media screen and (min-height: 480px) {
     .projects-list th {
         position: sticky;
@@ -180,6 +175,23 @@ function ordered_display($areas, $sort) {
 $sort = @$_GET['sort'];
 ordered_display($areas, $sort);
 echo "
+<script>
+(function () {
+    var list = document.querySelector('.projects-list');
+    if (!list || !window.matchMedia) { return; }
+    var mql = window.matchMedia('(max-width: 767px)');
+    function syncTabindex() {
+        if (mql.matches) {
+            list.tabIndex = 0;
+        } else {
+            list.removeAttribute('tabindex');
+        }
+    }
+    syncTabindex();
+    if (mql.addEventListener) { mql.addEventListener('change', syncTabindex); }
+    else if (mql.addListener) { mql.addListener(syncTabindex); }
+})();
+</script>
 <p>
 If you run a BOINC-based project
 and would like it to be included on this list,
