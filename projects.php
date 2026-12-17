@@ -47,7 +47,7 @@ function comp_area($p1, $p2) {
     if ($p1->area == $p2->area) {
         return strcasecmp($p1->name, $p2->name);
     }
-    return $p1->area > $p2->area;
+    return $p1->area <=> $p2->area;
 }
 
 function ordered_display($areas, $sort) {
