@@ -6,7 +6,36 @@ require_once("get_platforms.inc");
 
 $is_login_page = true;
 
-page_head(tra("Choosing BOINC projects"));
+$head_extra = '<style>
+@media screen and (max-width: 767px) {
+    .projects-list {
+        margin-bottom: 20px;
+        overflow-x: auto;
+    }
+    .projects-list .table {
+        margin-bottom: 0;
+    }
+}
+@media screen and (max-width: 767px) and (min-height: 480px) {
+    .projects-list {
+        max-height: 75vh;
+        overflow: auto;
+    }
+}
+@media screen and (min-height: 480px) {
+    .projects-list th {
+        position: sticky;
+        top: 0;
+        z-index: 1;
+        background-color: inherit;
+    }
+    .projects-list:has(td a:focus-visible) th {
+        position: static;
+    }
+}
+</style>
+';
+page_head(tra("Choosing BOINC projects"), null, false, '', $head_extra);
 
 echo sprintf("
 <script src=\"wz_tooltip.js\"></script>
@@ -63,6 +92,10 @@ function ordered_display($areas, $sort) {
         }
     }
     usort($projects, $sort=="area"?'comp_area':'comp_name');
+    echo sprintf(
+        '<div class="projects-list" tabindex="0" role="region" aria-label="%s">' . "\n",
+        htmlspecialchars(tra("Choosing BOINC projects"), ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8')
+    );
     start_table("table-striped");
     if ($sort=="area") {
         $name_title = sprintf(
@@ -136,6 +169,7 @@ function ordered_display($areas, $sort) {
         $n = 1-$n;
     }
     end_table();
+    echo "</div>\n";
 }
 
 $sort = @$_GET['sort'];
