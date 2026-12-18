@@ -116,13 +116,16 @@ function get_platform_icon_flags($platforms) {
     return $x;
 }
 
+$icon_height = 40;
+
 function icon_image($fname, $title, $background=false) {
+    global $icon_height;
     return sprintf(
         '<img hspace=%d %s vspace=%d height=%d src=images/%s title="%s">%s',
         5,          // horiz pad
         $background?'style="background-color:white;"':'',
         4,          // vert pad
-        40,         // height
+        $icon_height,
         $fname,
         $title,
         "\n"
@@ -130,8 +133,8 @@ function icon_image($fname, $title, $background=false) {
 }
 
 function platform_icons($f) {
+    global $icon_height;
     $x = "";
-    $ht = 40;
     $hs = 5;
     $vs = 4;
     if ($f->windows) {
@@ -361,7 +364,9 @@ function get_platforms_string($url, $comma=true) {
     return make_friendly_string($l, $comma);
 }
 
-function get_platform_icons($url) {
+function get_platform_icons($url, $ht) {
+    global $icon_height;
+    $icon_height = $ht;
     $platforms = get_platforms_cached($url);
     $flags = get_platform_icon_flags($platforms);
     return platform_icons($flags);
